@@ -1,0 +1,17 @@
+body {
+    background-color: #fff0f0;
+}
+
+.landing {
+    height: 100vh;
+    background-image: url(../img/cover1.jpg);
+    background-size: cover;
+    background-position: center;
+    color:black;
+}
+.abotus{
+    background-color: beige;
+}
+.navbg{
+    background-color: #f7caca;
+}
